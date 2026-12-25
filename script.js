@@ -1,6 +1,8 @@
 const themeToggle = document.querySelector(".theme-toggle");
 const toggleLabel = document.querySelector(".toggle-label");
 
+console.log("Version 3 ready");
+
 themeToggle.addEventListener("click", () => {
   const isEvening = document.body.classList.toggle("evening");
 
