@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f7fb">
-  <meta name="description" content="A warm welcome to Version 1.">
-  <title>Welcome — Version 1</title>
+  <meta name="description" content="A warm welcome to Version 2.">
+  <title>Welcome — Version 2</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="welcome">
     <section class="welcome-card" aria-labelledby="welcome-title">
-      <p class="version">VERSION 1</p>
+      <p class="version">VERSION 2</p>
       <h1 id="welcome-title">A fresh start.<br><span>Welcome.</span></h1>
       <p class="intro">
         This is the beginning of something good. Take a look around, make yourself at home,
@@ -20,7 +20,12 @@
       <div class="welcome-mark" aria-hidden="true">
         <span></span><span></span><span></span>
       </div>
+      <button class="theme-toggle" type="button" aria-pressed="false">
+        <span class="toggle-icon" aria-hidden="true"></span>
+        <span class="toggle-label">Switch to evening</span>
+      </button>
     </section>
   </main>
+  <script src="script.js"></script>
 </body>
 </html>

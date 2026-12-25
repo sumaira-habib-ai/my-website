@@ -100,6 +100,77 @@ h1 span {
   background: #7968e9;
 }
 
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 32px;
+  padding: 11px 16px;
+  border: 1px solid rgb(124 108 242 / 18%);
+  border-radius: 999px;
+  background: rgb(124 108 242 / 8%);
+  color: #5d51b7;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 180ms ease, border-color 180ms ease, transform 180ms ease;
+}
+
+.theme-toggle:hover {
+  border-color: rgb(124 108 242 / 36%);
+  background: rgb(124 108 242 / 14%);
+  transform: translateY(-1px);
+}
+
+.theme-toggle:focus-visible {
+  outline: 3px solid rgb(124 108 242 / 28%);
+  outline-offset: 3px;
+}
+
+.toggle-icon {
+  width: 14px;
+  height: 14px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  box-shadow: 4px -2px 0 -2px #f5f7fb inset;
+  transition: box-shadow 220ms ease, background 220ms ease;
+}
+
+body.evening {
+  background:
+    radial-gradient(ellipse at 12% 16%, rgb(79 95 145 / 34%), transparent 34rem),
+    radial-gradient(ellipse at 88% 84%, rgb(105 81 136 / 30%), transparent 32rem),
+    #1e2333;
+  color: #f3f5ff;
+}
+
+body.evening .welcome-card {
+  border-color: rgb(255 255 255 / 10%);
+  background: rgb(31 36 53 / 88%);
+  box-shadow: 0 28px 80px rgb(0 0 0 / 24%);
+}
+
+body.evening .intro,
+body.evening .version {
+  color: #abb3c9;
+}
+
+body.evening h1 span,
+body.evening .theme-toggle {
+  color: #b9afff;
+}
+
+body.evening .theme-toggle {
+  border-color: rgb(185 175 255 / 24%);
+  background: rgb(185 175 255 / 10%);
+}
+
+body.evening .toggle-icon {
+  background: #b9afff;
+  box-shadow: none;
+}
+
 @media (max-width: 480px) {
   .welcome-card {
     border-radius: 22px;
